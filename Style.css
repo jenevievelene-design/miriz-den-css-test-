@@ -1,0 +1,570 @@
+
+/* =====================================================
+   MIRIZ'S CHERRY BLOSSOM GARDEN
+   Custom Lioden Territory CSS
+   Botanical / Translucent Theme
+   ===================================================== */
+
+
+/* =====================================================
+   01 — COLOR PALETTE
+   ===================================================== */
+
+:root {
+    --pink: #E8CEDD;
+    --cherry: #EBC0D9;
+    --rose: #EFA9D0;
+
+    --sage: #BBD29E;
+    --mint: #9CD8B1;
+    --leaf: #D2DFB5;
+
+    --green: #536D52;
+    --deep: #405A45;
+
+    --glass: rgba(255,255,255,0.76);
+    --glass-soft: rgba(255,255,255,0.48);
+    --glass-pink: rgba(232,206,221,0.65);
+    --glass-green: rgba(187,210,158,0.72);
+
+    --border: rgba(145,177,126,0.85);
+    --shadow: 0 3px 12px rgba(64,90,69,0.12);
+}
+
+
+/* =====================================================
+   02 — MAIN BACKGROUND
+   ===================================================== */
+
+body {
+    background-color: #E8CEDD !important;
+
+    background-image:
+        url("PASTE_DEN_BACKGROUND_URL") !important;
+
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+
+    color: #536D52 !important;
+    font-family: Georgia, serif !important;
+}
+
+
+/* =====================================================
+   03 — CHERRY BLOSSOM CURSOR
+   ===================================================== */
+
+body {
+    cursor: url("CHERRY_BLOSSOM_CURSOR_URL") 5 5, auto !important;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+    cursor: url("CHERRY_BLOSSOM_CURSOR_URL") 5 5, pointer !important;
+}
+
+
+/* =====================================================
+   04 — GLOBAL CONTENT
+   ===================================================== */
+
+.main,
+.col-md-9,
+.col-md-3 {
+    background: transparent !important;
+}
+
+a:link,
+a:visited {
+    color: #64875F !important;
+    transition: color 0.2s ease;
+}
+
+a:hover,
+a:active {
+    color: #C66D9F !important;
+    text-decoration: none !important;
+}
+
+p,
+td,
+th,
+li,
+label {
+    color: #536D52 !important;
+}
+
+
+/* =====================================================
+   05 — TOP NAVIGATION
+   ===================================================== */
+
+.topbar {
+    background: rgba(187,210,158,0.96) !important;
+    border-bottom: 2px solid #9CD8B1 !important;
+}
+
+.topbar a {
+    color: #405A45 !important;
+}
+
+.navbar {
+    background: rgba(232,206,221,0.96) !important;
+    border-bottom: 2px solid #BBD29E !important;
+    box-shadow: var(--shadow);
+}
+
+.navbar-default .navbar-nav > li > a {
+    color: #405A45 !important;
+}
+
+.navbar-default .navbar-nav > li > a:hover {
+    background: rgba(255,255,255,0.45) !important;
+    color: #C66D9F !important;
+}
+
+
+/* =====================================================
+   06 — BREADCRUMBS
+   ===================================================== */
+
+.breadcrumb {
+    background: var(--glass) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px !important;
+    color: #536D52 !important;
+    box-shadow: var(--shadow);
+}
+
+
+/* =====================================================
+   07 — TERRITORY TITLES
+   ===================================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: #405A45 !important;
+    font-family: Georgia, serif !important;
+    font-weight: normal !important;
+}
+
+h1 {
+    letter-spacing: 1px;
+}
+
+
+/* =====================================================
+   08 — TERRITORY TABLES
+   ===================================================== */
+
+.table {
+    background: var(--glass) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 9px !important;
+    box-shadow: var(--shadow);
+}
+
+.table .top {
+    background: var(--glass-green) !important;
+    color: #405A45 !important;
+    border-bottom: 2px solid #9CD8B1 !important;
+    font-family: Georgia, serif !important;
+    letter-spacing: 0.6px;
+}
+
+.table .bottom {
+    background: var(--glass-pink) !important;
+    color: #405A45 !important;
+    border-top: 1px solid var(--border) !important;
+}
+
+
+/* =====================================================
+   09 — TERRITORY ABOUT SECTION
+   ===================================================== */
+
+#about.table {
+    background: var(--glass) !important;
+    border: 1px solid var(--border) !important;
+}
+
+#about td.right {
+    background: var(--glass-green) !important;
+}
+
+#about td.left {
+    background: var(--glass) !important;
+}
+
+#about .inner-table {
+    background: var(--glass-soft) !important;
+    border: 1px solid var(--border) !important;
+}
+
+#about .inner-table .right {
+    background: var(--glass-green) !important;
+}
+
+#about .inner-table .left {
+    background: var(--glass) !important;
+}
+
+
+/* =====================================================
+   10 — PLAYER INFORMATION
+   ===================================================== */
+
+#player.table {
+    background: var(--glass) !important;
+    border: 1px solid var(--border) !important;
+}
+
+#player .top {
+    background: var(--glass-green) !important;
+}
+
+#player .bottom {
+    background: var(--glass-pink) !important;
+}
+
+
+/* =====================================================
+   11 — PRIDE OVERVIEW
+   ===================================================== */
+
+#pride.table {
+    background: var(--glass) !important;
+    border: 1px solid var(--border) !important;
+}
+
+#pride .top {
+    background: var(--glass-green) !important;
+}
+
+#pride .bottom {
+    background: var(--glass-pink) !important;
+}
+
+
+/* =====================================================
+   12 — RECENT ALLIES
+   ===================================================== */
+
+#allies.table {
+    background: var(--glass) !important;
+    border: 1px solid var(--border) !important;
+}
+
+#allies .top {
+    background: var(--glass-green) !important;
+}
+
+#allies .bottom {
+    background: var(--glass-pink) !important;
+}
+
+
+/* =====================================================
+   13 — CLAN MEMBERSHIPS
+   ===================================================== */
+
+#clans.table {
+    background: var(--glass) !important;
+    border: 1px solid var(--border) !important;
+}
+
+#clans .top {
+    background: var(--glass-green) !important;
+}
+
+#clans .bottom {
+    background: var(--glass-pink) !important;
+}
+
+
+/* =====================================================
+   14 — INNER TABLES
+   ===================================================== */
+
+.inner-table {
+    background: var(--glass-soft) !important;
+    border: 1px solid var(--border) !important;
+}
+
+.inner-table .right {
+    background: var(--glass-green) !important;
+    color: #405A45 !important;
+}
+
+.inner-table .left {
+    background: var(--glass) !important;
+    color: #536D52 !important;
+}
+
+
+/* =====================================================
+   15 — GIVING AND EVENT PANELS
+   ===================================================== */
+
+.panel {
+    background: var(--glass) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 10px !important;
+    box-shadow: var(--shadow) !important;
+}
+
+.panel-heading {
+    background: var(--glass-green) !important;
+    color: #405A45 !important;
+    border-bottom: 2px solid #9CD8B1 !important;
+}
+
+.panel-body {
+    background: var(--glass-soft) !important;
+}
+
+
+/* =====================================================
+   16 — RECENT MESSAGES
+   ===================================================== */
+
+#messages,
+#messages .table {
+    background: var(--glass) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 9px !important;
+}
+
+#messages tr:nth-child(even) {
+    background: var(--glass-pink) !important;
+}
+
+#messages tr:nth-child(odd) {
+    background: var(--glass) !important;
+}
+
+
+/* =====================================================
+   17 — CAVE AND DEN THUMBNAILS
+   ===================================================== */
+
+/*
+   TEMPORARY IMAGE PLACEHOLDER
+
+   Replace TEMPORARY_CAVE_IMAGE_URL with one
+   hosted botanical image.
+
+   .cave-grid is a provisional selector.
+   Verify it matches the actual Lioden cave markup.
+*/
+
+.cave-grid img {
+    content: url("TEMPORARY_CAVE_IMAGE_URL") !important;
+
+    object-fit: cover !important;
+
+    border: 3px solid #BBD29E !important;
+    outline: 1px solid #E8CEDD !important;
+    outline-offset: 2px;
+
+    border-radius: 9px !important;
+
+    box-shadow:
+        0 2px 5px rgba(64,90,69,0.15),
+        0 0 0 4px rgba(255,255,255,0.65) !important;
+
+    transition: all 0.3s ease;
+}
+
+.cave-grid img:hover {
+    border-color: #EFA9D0 !important;
+
+    box-shadow:
+        0 3px 10px rgba(64,90,69,0.2),
+        0 0 0 4px rgba(232,206,221,0.8) !important;
+
+    transform: translateY(-2px);
+}
+
+.cave-grid a {
+    color: #536D52 !important;
+    font-family: Georgia, serif !important;
+    text-decoration: none !important;
+}
+
+
+/* =====================================================
+   18 — DYNASTY AND ACHIEVEMENTS
+   ===================================================== */
+
+a[href*="dynasty"],
+a[href*="achievements"],
+a[href*="showcase"] {
+    transition: opacity 0.2s ease;
+}
+
+a[href*="dynasty"]:hover,
+a[href*="achievements"]:hover,
+a[href*="showcase"]:hover {
+    opacity: 0.85;
+}
+
+
+/* =====================================================
+   19 — CURRENCY ICON PLACEHOLDERS
+   ===================================================== */
+
+/* GOLDEN BEETLES */
+
+img[src*="GB_IMAGE_FILENAME"] {
+    content: url("CUSTOM_GB_ICON_URL") !important;
+    width: 22px !important;
+    height: 22px !important;
+    object-fit: contain !important;
+}
+
+/* SILVER BEETLES */
+
+img[src*="SB_IMAGE_FILENAME"] {
+    content: url("CUSTOM_SB_ICON_URL") !important;
+    width: 22px !important;
+    height: 22px !important;
+    object-fit: contain !important;
+}
+
+/* EVENT CURRENCY */
+
+img[src*="EVENT_IMAGE_FILENAME"] {
+    content: url("CUSTOM_EVENT_ICON_URL") !important;
+    width: 22px !important;
+    height: 22px !important;
+    object-fit: contain !important;
+}
+
+
+/* =====================================================
+   20 — FORMS AND INPUTS
+   ===================================================== */
+
+input,
+textarea,
+select {
+    background: rgba(255,255,255,0.92) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 6px !important;
+    color: #405A45 !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #D88CB6 !important;
+    outline: none !important;
+
+    box-shadow:
+        0 0 5px rgba(216,140,182,0.3) !important;
+}
+
+
+/* =====================================================
+   21 — BUTTONS
+   ===================================================== */
+
+.btn,
+button,
+input[type="submit"],
+input[type="button"] {
+    background: #BBD29E !important;
+    border: 1px solid #405A45 !important;
+    border-radius: 7px !important;
+    color: #405A45 !important;
+    box-shadow: none !important;
+    transition: 0.2s ease;
+}
+
+.btn:hover,
+button:hover,
+input[type="submit"]:hover {
+    background: #EBC0D9 !important;
+    border-color: #D88CB6 !important;
+    color: #70445B !important;
+}
+
+
+/* =====================================================
+   22 — DECORATIVE DIVIDERS
+   ===================================================== */
+
+hr {
+    border: 0 !important;
+    border-top: 1px solid #EBC0D9 !important;
+    opacity: 0.85;
+}
+
+
+/* =====================================================
+   23 — SCROLLBAR
+   ===================================================== */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #E8CEDD;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #BBD29E;
+    border: 2px solid #E8CEDD;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #9CD8B1;
+}
+
+
+/* =====================================================
+   24 — TEXT SELECTION
+   ===================================================== */
+
+::selection {
+    background: #EBC0D9;
+    color: #405A45;
+}
+
+
+/* =====================================================
+   25 — MOBILE ADJUSTMENTS
+   ===================================================== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        background-attachment: scroll !important;
+    }
+
+    .table,
+    .panel {
+        border-radius: 7px !important;
+    }
+
+    .table {
+        max-width: 100%;
+    }
+
+    .cave-grid img {
+        border-width: 2px !important;
+        outline-offset: 1px;
+    }
+
+}
