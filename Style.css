@@ -562,9 +562,189 @@ hr {
         max-width: 100%;
     }
 
-    .cave-grid img {
-        border-width: 2px !important;
-        outline-offset: 1px;
+}
+
+/* =====================================================
+   26 — CHERRY BLOSSOM BOTANICAL FRAMES
+   ===================================================== */
+
+/* CAVE OUTER FRAME */
+
+div.cave-grid {
+    background: rgba(255,255,255,0.65) !important;
+
+    border: 2px solid #BBD29E !important;
+    border-radius: 11px !important;
+
+    padding: 5px !important;
+    margin: 4px !important;
+
+    box-shadow:
+        0 2px 6px rgba(64,90,69,0.12),
+        inset 0 0 0 2px rgba(232,206,221,0.65) !important;
+
+    transition: all 0.25s ease;
+}
+
+/* CAVE IMAGE FRAME */
+
+div.cave-grid > img {
+    border: 2px solid #E8CEDD !important;
+    border-radius: 7px !important;
+
+    outline: 1px solid #9CB887 !important;
+    outline-offset: 1px;
+
+    box-shadow: 0 2px 5px rgba(64,90,69,0.16);
+    
+    transition: all 0.25s ease;
+}
+
+/* CAVE HOVER EFFECT */
+
+div.cave-grid:hover {
+    border-color: #EFA9D0 !important;
+
+    box-shadow:
+        0 4px 10px rgba(64,90,69,0.15),
+        inset 0 0 0 2px rgba(235,192,217,0.7) !important;
+}
+
+div.cave-grid:hover > img {
+    border-color: #BBD29E !important;
+}
+
+/* CAVE LABELS */
+
+div.cave-grid {
+    color: #536D52 !important;
+    font-family: Georgia, serif !important;
+}
+
+
+/* =====================================================
+   27 — GENERAL BOTANICAL BORDERS
+   ===================================================== */
+
+/* MAIN TERRITORY TABLES */
+
+.table {
+    border: 1px solid #91B17E !important;
+    border-radius: 10px !important;
+    box-shadow: 0 3px 9px rgba(64,90,69,0.10) !important;
+}
+
+/* TABLE HEADERS */
+
+.table .top {
+    border-bottom: 2px solid #9CD8B1 !important;
+}
+
+/* TABLE FOOTERS */
+
+.table .bottom {
+    border-top: 1px solid #E8CEDD !important;
+}
+
+/* INNER TABLES */
+
+.inner-table {
+    border: 1px solid rgba(145,177,126,0.8) !important;
+    border-radius: 6px !important;
+    overflow: hidden;
+}
+
+/* GENERAL PANELS */
+
+.panel {
+    border: 1px solid #BBD29E !important;
+    border-radius: 11px !important;
+
+    box-shadow:
+        0 3px 10px rgba(64,90,69,0.10) !important;
+}
+
+/* PANEL HEADERS */
+
+.panel-heading {
+    border-bottom: 2px solid #9CD8B1 !important;
+    border-radius: 9px 9px 0 0 !important;
+}
+
+/* BREADCRUMBS */
+
+.breadcrumb {
+    border: 1px solid #BBD29E !important;
+    border-radius: 8px !important;
+}
+
+/* COMMENT BOXES */
+
+#commentBox,
+.comment-box {
+    border: 1px solid #BBD29E !important;
+    border-radius: 10px !important;
+    box-shadow: 0 2px 7px rgba(64,90,69,0.10);
+}
+
+/* INPUTS */
+
+input,
+textarea,
+select {
+    border: 1px solid #BBD29E !important;
+    border-radius: 6px !important;
+}
+
+/* GENERAL DIVIDERS */
+
+hr {
+    border: 0 !important;
+    border-top: 1px solid #EBC0D9 !important;
+}
+
+
+/* =====================================================
+   28 — BOTANICAL BEETLE MOUND FRAMES
+   ===================================================== */
+
+div.mound-grid {
+    background: rgba(255,255,255,0.65) !important;
+
+    border: 2px solid #BBD29E !important;
+    border-radius: 10px !important;
+
+    padding: 4px !important;
+
+    box-shadow: 0 2px 6px rgba(64,90,69,0.12);
+}
+
+div.mound-grid > img {
+    border: 2px solid #E8CEDD !important;
+    border-radius: 6px !important;
+}
+
+
+/* =====================================================
+   29 — MOBILE BORDER ADJUSTMENTS
+   ===================================================== */
+
+@media screen and (max-width: 768px) {
+
+    div.cave-grid {
+        border-width: 1px !important;
+        padding: 3px !important;
+        margin: 2px !important;
+    }
+
+    div.cave-grid > img {
+        border-width: 1px !important;
+    }
+
+    .table,
+    .panel {
+        border-radius: 7px !important;
     }
 
 }
+
